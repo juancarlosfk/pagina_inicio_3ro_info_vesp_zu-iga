@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELOCE MOTOS | Concesionario Oficial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- BARRA SUPERIOR -->
+    <div class="top-bar">
+        <div class="container top-bar-flex">
+            <div class="top-links">
+                <a href="#modelos" id="nav-modelos-top">MODELOS</a>
+                <a href="#Financiacion">FINANCIACIÓN</a>
+                <a href="#sucursales">SUCURSALES</a>
+            </div>
+            <div class="top-contact">Soporte Oficial: 0800-444-VELOCE (8356)</div>
+        </div>
+    </div>
+
+    <!-- ENCABEZADO PRINCIPAL -->
+    <header class="main-header">
+        <div class="container header-flex">
+            <div class="logo-area">
+                <span style="font-size: 24px; font-weight: 900; font-style: italic; color: #111;">VELOCE<span style="color: #e50012;">MOTOS</span></span>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#modelos" id="filter-motos">MOTOS</a></li>
+                    <li><a href="#modelos" id="filter-quads">CUATRICICLOS</a></li>
+                    <!-- AQUÍ ESTÁ AGREGADO EL ID QUE CONECTA CON SCRIPT.JS -->
+                    <li><a href="#modelos" id="filter-accesorios">ACCESORIOS</a></li>
+                    <li><a href="#taller">POSTVENTA</a></li>
+                </ul>
+            </nav>
+            <button class="search-btn">🔍</button>
+        </div>
+    </header>
+
+    <!-- SECCIÓN HERO (SLIDER PRINCIPAL INTERACTIVO) -->
+    <section class="hero-section">
+        <div class="container hero-grid">
+            
+            <!-- Contenido del Slider (Cambiante mediante JS) -->
+            <div class="hero-left">
+                <p class="hero-subtitle" id="hero-subtitle">LINEA DEPORTIVA SUPREMA</p>
+                <h1 class="hero-title" id="hero-title">NINJA H2R</h1>
+                
+                <div class="price-container">
+                    <span class="price-tagline">Precio Sugerido</span>
+                    <div class="price-main" id="hero-price">$55.000</div>
+                    <span class="price-conditions">ENTREGA INMEDIATA | FINANCIACIÓN TASA 0%</span>
+                </div>
+
+                <a href="#cotizar" class="cta-button" id="btn-main-action">Reservar Online</a>
+            </div>
+
+            <!-- Imagen del Slider con Ficha Técnica en Hover -->
+            <div class="hero-right">
+                <div class="image-frame">
+                    <img src="images (6).jpg" alt="Moto Principal Veloce" id="slider-img" class="active-slide-img">
+                    
+                    <!-- Ficha técnica emergente en Hover para el Slider -->
+                    <div class="hero-specs" id="hero-specs-overlay">
+                        <h4>Especificaciones Técnicas</h4>
+                        <ul id="hero-specs-list">
+                            <!-- Se inyecta dinámicamente mediante JS -->
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Indicadores del Slider -->
+        <div class="slider-dots">
+            <div class="dot active" data-index="0"></div>
+            <div class="dot" data-index="1"></div>
+            <div class="dot" data-index="2"></div>
+            <div class="dot" data-index="3"></div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN VIDEO DESTACADO (HONDA XR 190L) -->
+    <section class="video-section">
+        <div class="container">
+            <h2 class="section-heading" style="color: #ffffff;">LANZAMIENTO <span style="color: #e50012;">EXCLUSIVO</span></h2>
+            <p style="color: #aaa; margin-bottom: 25px; font-size: 14px;">Conoce en detalle la nueva Honda XR 190L versión 2.0 disponible en nuestro showroom.</p>
+            
+            <div class="video-container">
+                <video controls autoplay muted loop id="video-destacado">
+                    <source src="videomoto.mp4" type="video/mp4">
+                    Tu navegador no soporta la reproducción de video HTML5.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: CATÁLOGO DE MODELOS DESTACADOS -->
+    <main class="content-section" id="modelos">
+        <div class="container">
+            <h2 class="section-heading" id="catalogo-titulo">TODOS LOS MODELOS <span style="color: #e50012;">VELOCE</span></h2>
+            <p style="color: #666; margin-bottom: 40px; font-size: 14px;">Pasa el cursor sobre cualquier vehículo para ver su año, cilindrada e información técnica detallada.</p>
+            
+            <div class="models-grid" id="catalog-grid">
+                <!-- Las tarjetas se generan dinámicamente mediante JS para permitir el filtrado sin recargar -->
+            </div>
+        </div>
+    </main>
+
+    <!-- PESTAÑA FLOTANTE LATERAL -->
+    <div class="floating-tab">
+        <a href="#cotizar" id="btn-floating-cotizar">
+            <span class="icon">📋</span>
+            <span>COTIZAR</span>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
